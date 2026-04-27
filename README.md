@@ -1,6 +1,4 @@
-Ecco il contenuto del `README.md` all'interno del blocco di codice, così puoi copiarlo mantenendo tutta la formattazione originale:
 
-```markdown
 # JobAgent
 
 JobAgent is an intelligent automation tool designed to streamline the search and analysis of job and PhD vacancies. It combines the power of Tavily for targeted web searching, Firecrawl for clean markdown scraping, and Gemini 3 Flash (via AI Studio) for personalized candidate-to-job matching.
