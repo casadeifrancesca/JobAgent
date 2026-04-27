@@ -1,0 +1,21 @@
+# --- SICUREZZA ---
+.env
+
+# --- PYTHON ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+bin/
+lib/
+
+# --- OUTPUT DEL PROGETTO ---
+results.csv
+*.log
+results/
+
+# --- SISTEMA OPERATIVO ---
+.DS_Store
+Thumbs.db
